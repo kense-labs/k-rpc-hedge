@@ -1,0 +1,6 @@
+namespace core;
+import std;
+
+fn replica_finish(hedge_delay: i64, replica_lat: i64) -> i64 {
+    return hedge_delay + replica_lat;
+}
