@@ -1,6 +1,6 @@
 namespace rpc_hedge;
 import std;
-import .internal.core;
+import .internal.rpc_hedge_core;
 
 struct HedgeOutcome {
     ok:               bool = false,
@@ -31,7 +31,7 @@ fn first_success(
     }
     let launch_rep = primary_ms > hedge_delay_ms || !primary_ok;
     let p_win = primary_ms;
-    let r_win = core::replica_finish(hedge_delay_ms, replica_ms);
+    let r_win = rpc_hedge_core::replica_finish(hedge_delay_ms, replica_ms);
     let p_valid = primary_ok && p_win <= deadline_ms;
     let r_valid = launch_rep && replica_ok && r_win <= deadline_ms;
 

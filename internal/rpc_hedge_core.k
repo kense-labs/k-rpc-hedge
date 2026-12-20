@@ -1,4 +1,4 @@
-namespace core;
+namespace rpc_hedge_core;
 import std;
 
 fn replica_finish(hedge_delay: i64, replica_lat: i64) -> i64 {
