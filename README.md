@@ -1,6 +1,6 @@
 # k-rpc-hedge
 
-K0476 · 延迟副本请求 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
+K0476 · 延迟副本请求 · **v0.1.1** · K `>=0.8.5` · [MIT](LICENSE) · [生态目录](https://github.com/kense-labs/kense/tree/main/ecosystem)
 
 延迟副本请求（Hedging）协调：主请求超阈值触发副请求，返回首个未超时成功响应并精确统计取消副本数。
 
@@ -11,7 +11,7 @@ K0476 · 延迟副本请求 · **v0.1.0** · K `>=0.8.5` · [MIT](LICENSE) · [�
 在消费项目运行以下命令安装并锁定兼容版本，随后在源码中 `import rpc_hedge;`：
 
 ```sh
-k add kense-labs/k-rpc-hedge --version "^0.1.0"
+k add kense-labs/k-rpc-hedge --version "^0.1.1"
 k lock
 k audit
 ```
