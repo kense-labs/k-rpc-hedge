@@ -11,7 +11,7 @@ struct HedgeOutcome {
     cancelled:        i64  = 0,
 }
 
-fn hedge_diagnostic(rc: i64) -> const u8[:] {
+inline fn hedge_diagnostic(rc: i64) -> const u8[:] {
     if rc == 0 { return "ok"; }
     if rc == 1 { return "invalid_hedge_timings"; }
     if rc == 2 { return "all_hedged_attempts_failed_or_timed_out"; }
